@@ -758,6 +758,19 @@ namespace Toro
                     //CaricaImmagineDaListBox();
                 }
 
+                var impostazioni = Configurazione.CaricaImpostazioni();
+                if (impostazioni.PercorsoSalvaDownloadBing.Trim() != TxtPercorsoCartella.Text.Trim())
+                {
+                    if (Utility.MessaggioSiNo("Il percorso è diverso da quello memorizzato in precedenza, si vuole salvare? "))
+                    {
+                        impostazioni.PercorsoSalvaDownloadBing = TxtPercorsoCartella.Text.Trim();
+                        Configurazione.SalvaImpostazioni(impostazioni);
+
+                    }
+
+                }
+
+
 
             }
             catch (Exception ex)
@@ -901,8 +914,18 @@ namespace Toro
                     Utility.MessaggioInfo("Selezionare una cartella per la copia dei file");
                     return;
                 }
-                //TODO: Mettere condizione che verifica se la cartella è salvata nelle impostazioni, altrimenti visualizza un messaggio a video
+                 
+                var impostazioni = Configurazione.CaricaImpostazioni();
+                if (impostazioni.PercorsoSalvaImmaginiBlocco.Trim() != TxtPercorsoFileSfondo.Text.Trim())
+                {
+                    if (Utility.MessaggioSiNo("Il percorso è diverso da quello memorizzato in precedenza, si vuole salvare? "))
+                    {
+                        impostazioni.PercorsoSalvaImmaginiBlocco = TxtPercorsoFileSfondo.Text.Trim();
+                        Configurazione.SalvaImpostazioni(impostazioni);
 
+                    }
+
+                }
 
 
                 //CaricaImmaginiDiBloccoSchermo();
@@ -1029,7 +1052,17 @@ namespace Toro
                     Utility.MessaggioInfo("Selezionare una cartella per la copia dei file");
                     return;
                 }
+                var impostazioni = Configurazione.CaricaImpostazioni();
+                if (impostazioni.PercorsoSalvaImmaginiContenutiSuggeriti.Trim() != TxtContenutiSuggeriti.Text.Trim())
+                {
+                    if (Utility.MessaggioSiNo("Il percorso è diverso da quello memorizzato in precedenza, si vuole salvare? "))
+                    {
+                        impostazioni.PercorsoSalvaImmaginiContenutiSuggeriti = TxtContenutiSuggeriti.Text.Trim();
+                        Configurazione.SalvaImpostazioni(impostazioni);
 
+                    }
+
+                }
                 RilevaImmaginiSuggerite();
 
 
