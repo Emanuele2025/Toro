@@ -38,11 +38,7 @@ namespace Toro
 
         private void FrmImmaginiMS_Load(object sender, EventArgs e)
         {
-
-            //TODO salvare il percorso nella cartella utente
-            //Fare la visualizzazione solo quando si fa click sul tab 
-
-
+            //TODO: Prossime modifiche, visualizzare nella lista i file scaricati ed anteprima
             try
             {
 
