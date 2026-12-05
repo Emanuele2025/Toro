@@ -33,10 +33,10 @@ namespace Toro
 
         private CancellationTokenSource? _importCancellation;
 
-         
 
 
-        private void FrmImmaginiMS_Load(object sender, EventArgs e)
+
+        private async void FrmImmaginiMS_Load(object sender, EventArgs e)
         {
             //TODO: Prossime modifiche, visualizzare nella lista i file scaricati ed anteprima
             try
@@ -48,8 +48,12 @@ namespace Toro
                 TxtPercorsoCartella.Text = impostazioni.PercorsoSalvaDownloadBing;
                 TxtPercorsoFileSfondo.Text = impostazioni.PercorsoSalvaImmaginiBlocco;
                 TxtContenutiSuggeriti.Text = impostazioni.PercorsoSalvaImmaginiContenutiSuggeriti;
-
-
+                if (Directory.Exists(TxtPercorsoFileSfondo.Text))
+                {
+                    await LoadDestinationImagesAsync();
+                    if (lstboxFile.Items.Count > 0)
+                        lstboxFile.SelectedIndex = 0;
+                }
             }
             catch (Exception ex)
             {
@@ -824,7 +828,7 @@ namespace Toro
 
                     return;
                 }
-                
+
 
             }
             else
@@ -843,7 +847,7 @@ namespace Toro
 
 
                 string percorsoFileImmagine = "";
-                if (tbcImmaginiMS.SelectedTab.Name == "tbpImmaginiBlocco")
+                if (tbcImmaginiMS?.SelectedTab?.Name == "tbpImmaginiBlocco")
                 {
                     if (lstboxFile.SelectedIndex < 0)
                     {
@@ -910,7 +914,7 @@ namespace Toro
                     Utility.MessaggioInfo("Selezionare una cartella per la copia dei file");
                     return;
                 }
-                 
+
                 var impostazioni = Configurazione.CaricaImpostazioni();
                 if (impostazioni.PercorsoSalvaImmaginiBlocco.Trim() != TxtPercorsoFileSfondo.Text.Trim())
                 {
@@ -977,7 +981,7 @@ namespace Toro
             try
             {
                 string percorsoFileImmagine = "";
-                if (tbcImmaginiMS.SelectedTab.Name == "tbpImmaginiBlocco")
+                if (tbcImmaginiMS?.SelectedTab?.Name == "tbpImmaginiBlocco")
                 {
 
 
@@ -1230,12 +1234,12 @@ namespace Toro
                 MessageBox.Show($"Appunti non disponibili: {ex.Message}");
             }
 
-           
+
         }
 
         private void MniCopiaFileBloccoAppunti_Click(object sender, EventArgs e)
         {
-            
+
 
             try
             {
@@ -1283,7 +1287,7 @@ namespace Toro
 
                     }
 
-                   
+
                 }
 
             }
