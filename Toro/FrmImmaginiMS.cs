@@ -54,6 +54,33 @@ namespace Toro
                     if (lstboxFile.Items.Count > 0)
                         lstboxFile.SelectedIndex = 0;
                 }
+                //Per il blocco
+                if (Directory.Exists(TxtContenutiSuggeriti.Text))
+                {
+                    LstNomeFileContenuti.Items.Clear();
+
+                    foreach (string file in Directory.GetFiles(
+                                 TxtContenutiSuggeriti.Text))
+                    {
+                        try
+                        {
+                            using var img = Image.FromFile(file);
+
+                            LstNomeFileContenuti.Items.Add(file);
+                        }
+                        catch
+                        {
+                            // ignora file non immagine
+                        }
+                    }
+
+                    if (LstNomeFileContenuti.Items.Count > 0)
+                    {
+                        LstNomeFileContenuti.SelectedIndex = 0;
+                    }
+                }
+
+
             }
             catch (Exception ex)
             {
