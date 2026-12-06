@@ -38,13 +38,9 @@ namespace Toro
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            //TODO
-            //Icone
-             
-             
+            
             //FARE:
             
-            //Vedere se salva impostazioni
             
             //Trovare anche icona del programma
 

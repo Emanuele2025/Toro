@@ -38,7 +38,7 @@ namespace Toro
 
         private async void FrmImmaginiMS_Load(object sender, EventArgs e)
         {
-            //TODO: Prossime modifiche, visualizzare nella lista i file scaricati ed anteprima
+            
             try
             {
 
