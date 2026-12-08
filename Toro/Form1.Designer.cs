@@ -81,7 +81,7 @@
             mniChiudi.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             mniChiudi.Image = Properties.Resources.chiudi_16;
             mniChiudi.Name = "mniChiudi";
-            mniChiudi.Size = new Size(180, 22);
+            mniChiudi.Size = new Size(111, 22);
             mniChiudi.Text = "Chiudi";
             mniChiudi.Click += mniChiudi_Click;
             // 
@@ -129,6 +129,7 @@
             // 
             // gestioneFileToolStripMenuItem
             // 
+            gestioneFileToolStripMenuItem.Image = Properties.Resources.files;
             gestioneFileToolStripMenuItem.Name = "gestioneFileToolStripMenuItem";
             gestioneFileToolStripMenuItem.Size = new Size(180, 22);
             gestioneFileToolStripMenuItem.Text = "Gestione File...";
@@ -146,7 +147,7 @@
             // galleriaToolStripMenuItem
             // 
             galleriaToolStripMenuItem.Name = "galleriaToolStripMenuItem";
-            galleriaToolStripMenuItem.Size = new Size(180, 22);
+            galleriaToolStripMenuItem.Size = new Size(131, 22);
             galleriaToolStripMenuItem.Text = "Galleria...";
             galleriaToolStripMenuItem.ToolTipText = "Permette di utilizzare una finestra come cornice digitale, selezionando una cartella con delle foto";
             galleriaToolStripMenuItem.Click += galleriaToolStripMenuItem_Click;
@@ -154,7 +155,7 @@
             // MniMicrosoft
             // 
             MniMicrosoft.Name = "MniMicrosoft";
-            MniMicrosoft.Size = new Size(180, 22);
+            MniMicrosoft.Size = new Size(131, 22);
             MniMicrosoft.Text = "Microsoft..";
             MniMicrosoft.ToolTipText = "Strumenti per il download delle immagini da Bing, quelli del blocco schermo o di contenuti suggeriti";
             MniMicrosoft.Click += MniMicrosoft_Click;
@@ -170,7 +171,7 @@
             // 
             mniInformazioni.Image = Properties.Resources.Informazioni;
             mniInformazioni.Name = "mniInformazioni";
-            mniInformazioni.Size = new Size(180, 22);
+            mniInformazioni.Size = new Size(150, 22);
             mniInformazioni.Text = "Informazioni...";
             mniInformazioni.ToolTipText = "Finestra informativa del programma";
             mniInformazioni.Click += mniInformazioni_Click;
