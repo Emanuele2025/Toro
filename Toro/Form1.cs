@@ -38,15 +38,17 @@ namespace Toro
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            
+
             //FARE:
-            
-            
+
+
             //Trovare anche icona del programma
 
             //Funzione generale per trasmoare i byte in gb e così via
             //Sito di icone gratuie https://freeicon.com/it/ vedere se utilizzarle
             //Strumento online per convertire i file https://www.freeconvert.com/it
+            //Se creare form Varie e mettere varie funzionalità tra cui programmi che comunicatano esternamente, come questo https://emanuelemattei.blogspot.com/2025/09/c-rilevare-i-programmi-che-comunicano.html
+
 
         }
 
