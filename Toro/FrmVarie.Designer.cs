@@ -28,19 +28,93 @@
         /// </summary>
         private void InitializeComponent()
         {
+            label1 = new Label();
+            TbcVarieFunzionalita = new TabControl();
+            TbpReteEsterna = new TabPage();
+            tabPage2 = new TabPage();
+            BtnChiudi = new Button();
+            TbcVarieFunzionalita.SuspendLayout();
             SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.BackColor = SystemColors.Highlight;
+            label1.Dock = DockStyle.Top;
+            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            label1.ForeColor = SystemColors.ControlLightLight;
+            label1.Location = new Point(0, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(800, 22);
+            label1.TabIndex = 4;
+            label1.Text = "Toro- Varie funzionalità";
+            label1.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // TbcVarieFunzionalita
+            // 
+            TbcVarieFunzionalita.Controls.Add(TbpReteEsterna);
+            TbcVarieFunzionalita.Controls.Add(tabPage2);
+            TbcVarieFunzionalita.Dock = DockStyle.Top;
+            TbcVarieFunzionalita.Location = new Point(0, 22);
+            TbcVarieFunzionalita.Name = "TbcVarieFunzionalita";
+            TbcVarieFunzionalita.SelectedIndex = 0;
+            TbcVarieFunzionalita.Size = new Size(800, 303);
+            TbcVarieFunzionalita.TabIndex = 5;
+            // 
+            // TbpReteEsterna
+            // 
+            TbpReteEsterna.Location = new Point(4, 24);
+            TbpReteEsterna.Name = "TbpReteEsterna";
+            TbpReteEsterna.Padding = new Padding(3);
+            TbpReteEsterna.Size = new Size(792, 275);
+            TbpReteEsterna.TabIndex = 0;
+            TbpReteEsterna.Text = "Comuniazione esterna";
+            TbpReteEsterna.UseVisualStyleBackColor = true;
+            // 
+            // tabPage2
+            // 
+            tabPage2.Location = new Point(4, 24);
+            tabPage2.Name = "tabPage2";
+            tabPage2.Padding = new Padding(3);
+            tabPage2.Size = new Size(192, 72);
+            tabPage2.TabIndex = 1;
+            tabPage2.Text = "tabPage2";
+            tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // BtnChiudi
+            // 
+            BtnChiudi.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            BtnChiudi.Image = Properties.Resources.chiudi_16;
+            BtnChiudi.ImageAlign = ContentAlignment.MiddleRight;
+            BtnChiudi.Location = new Point(699, 418);
+            BtnChiudi.Name = "BtnChiudi";
+            BtnChiudi.Size = new Size(75, 23);
+            BtnChiudi.TabIndex = 7;
+            BtnChiudi.Text = "Chiudi";
+            BtnChiudi.UseVisualStyleBackColor = true;
             // 
             // FrmVarie
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(800, 464);
+            Controls.Add(BtnChiudi);
+            Controls.Add(TbcVarieFunzionalita);
+            Controls.Add(label1);
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FrmVarie";
             Text = "FrmVarie";
             Load += FrmVarie_Load;
+            TbcVarieFunzionalita.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Label label1;
+        private TabControl TbcVarieFunzionalita;
+        private TabPage TbpReteEsterna;
+        private TabPage tabPage2;
+        private Button BtnChiudi;
     }
 }
