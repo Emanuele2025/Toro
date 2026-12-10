@@ -21,12 +21,48 @@ namespace Toro
             try
             {
 
-
+                RilevaComunicazioniInternet();
             }
             catch (Exception ex)
             {
                 Utility.MessaggioErrore(Utility.Errore + ex.Message);
             }
+        }
+
+        private void DgvComunicazioneInternet_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+
+        #region Funzioni
+
+
+        private void RilevaComunicazioniInternet()
+        {
+            try
+            {
+                //  DgvComunicazioneInternet.DataSource = 
+            }
+            catch (Exception ex)
+            {
+                Utility.MessaggioErrore(Utility.Errore + ex.Message);
+            }
+
+
+
+
+        }
+
+
+        #endregion
+
+
+
+
+        private void BtnChiudi_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

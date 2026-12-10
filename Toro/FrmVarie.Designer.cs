@@ -31,9 +31,12 @@
             label1 = new Label();
             TbcVarieFunzionalita = new TabControl();
             TbpReteEsterna = new TabPage();
+            DgvComunicazioneInternet = new DataGridView();
             tabPage2 = new TabPage();
             BtnChiudi = new Button();
             TbcVarieFunzionalita.SuspendLayout();
+            TbpReteEsterna.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)DgvComunicazioneInternet).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -62,6 +65,7 @@
             // 
             // TbpReteEsterna
             // 
+            TbpReteEsterna.Controls.Add(DgvComunicazioneInternet);
             TbpReteEsterna.Location = new Point(4, 24);
             TbpReteEsterna.Name = "TbpReteEsterna";
             TbpReteEsterna.Padding = new Padding(3);
@@ -70,12 +74,22 @@
             TbpReteEsterna.Text = "Comuniazione esterna";
             TbpReteEsterna.UseVisualStyleBackColor = true;
             // 
+            // DgvComunicazioneInternet
+            // 
+            DgvComunicazioneInternet.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DgvComunicazioneInternet.Dock = DockStyle.Fill;
+            DgvComunicazioneInternet.Location = new Point(3, 3);
+            DgvComunicazioneInternet.Name = "DgvComunicazioneInternet";
+            DgvComunicazioneInternet.Size = new Size(786, 269);
+            DgvComunicazioneInternet.TabIndex = 0;
+            DgvComunicazioneInternet.CellContentClick += DgvComunicazioneInternet_CellContentClick;
+            // 
             // tabPage2
             // 
             tabPage2.Location = new Point(4, 24);
             tabPage2.Name = "tabPage2";
             tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(192, 72);
+            tabPage2.Size = new Size(792, 275);
             tabPage2.TabIndex = 1;
             tabPage2.Text = "tabPage2";
             tabPage2.UseVisualStyleBackColor = true;
@@ -91,6 +105,7 @@
             BtnChiudi.TabIndex = 7;
             BtnChiudi.Text = "Chiudi";
             BtnChiudi.UseVisualStyleBackColor = true;
+            BtnChiudi.Click += BtnChiudi_Click;
             // 
             // FrmVarie
             // 
@@ -106,6 +121,8 @@
             Text = "FrmVarie";
             Load += FrmVarie_Load;
             TbcVarieFunzionalita.ResumeLayout(false);
+            TbpReteEsterna.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)DgvComunicazioneInternet).EndInit();
             ResumeLayout(false);
         }
 
@@ -116,5 +133,6 @@
         private TabPage TbpReteEsterna;
         private TabPage tabPage2;
         private Button BtnChiudi;
+        private DataGridView DgvComunicazioneInternet;
     }
 }
