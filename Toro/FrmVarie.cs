@@ -19,15 +19,23 @@ namespace Toro
 
         private void FrmVarie_Load(object sender, EventArgs e)
         {
-            //TODO: mettere label del titolo + titolo finestra + controllo tabulatore
+            
+
+
             try
             {
+                Cursor.Current = Cursors.WaitCursor;
                 this.Text = Utility.TitoloFinestra;
                 RilevaComunicazioniInternet();
             }
             catch (Exception ex)
             {
                 Utility.MessaggioErrore(Utility.Errore + ex.Message);
+            }
+            finally
+            {
+                Cursor.Current = Cursors.Default;
+
             }
         }
 

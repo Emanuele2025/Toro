@@ -84,5 +84,15 @@ namespace Toro
             frmImmaginiMS.ShowDialog();
             Cursor.Current = Cursors.Default;
         }
+
+        private void MniVarie_Click(object sender, EventArgs e)
+        {
+            Cursor.Current = Cursors.WaitCursor;
+            using (FrmVarie varie = new FrmVarie())
+            {
+                varie.ShowDialog();
+            }
+            Cursor.Current = Cursors.Default;
+        }
     }
 }

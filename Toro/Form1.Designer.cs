@@ -44,6 +44,7 @@
             MniMicrosoft = new ToolStripMenuItem();
             infoToolStripMenuItem = new ToolStripMenuItem();
             mniInformazioni = new ToolStripMenuItem();
+            MniVarie = new ToolStripMenuItem();
             mnsMenu.SuspendLayout();
             SuspendLayout();
             // 
@@ -104,7 +105,7 @@
             // 
             // funzionalitàToolStripMenuItem
             // 
-            funzionalitàToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { convertitoriToolStripMenuItem, mniVerifiche, gestioneFileToolStripMenuItem, immaginiToolStripMenuItem });
+            funzionalitàToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { convertitoriToolStripMenuItem, mniVerifiche, gestioneFileToolStripMenuItem, immaginiToolStripMenuItem, MniVarie });
             funzionalitàToolStripMenuItem.Name = "funzionalitàToolStripMenuItem";
             funzionalitàToolStripMenuItem.Size = new Size(83, 20);
             funzionalitàToolStripMenuItem.Text = "Funzionalità";
@@ -176,6 +177,13 @@
             mniInformazioni.ToolTipText = "Finestra informativa del programma";
             mniInformazioni.Click += mniInformazioni_Click;
             // 
+            // MniVarie
+            // 
+            MniVarie.Name = "MniVarie";
+            MniVarie.Size = new Size(180, 22);
+            MniVarie.Text = "Varie";
+            MniVarie.Click += MniVarie_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -212,5 +220,6 @@
         private ToolStripMenuItem immaginiToolStripMenuItem;
         private ToolStripMenuItem galleriaToolStripMenuItem;
         private ToolStripMenuItem MniMicrosoft;
+        private ToolStripMenuItem MniVarie;
     }
 }

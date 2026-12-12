@@ -76,6 +76,7 @@
             // 
             // DgvComunicazioneInternet
             // 
+            DgvComunicazioneInternet.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
             DgvComunicazioneInternet.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             DgvComunicazioneInternet.Dock = DockStyle.Fill;
             DgvComunicazioneInternet.Location = new Point(3, 3);
