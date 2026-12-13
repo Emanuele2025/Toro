@@ -72,10 +72,6 @@ namespace Toro
 
                 dttDati.Columns.Add(dtcStato);
 
-
-
-
-
                 Process netstat = new Process();
 
                 netstat.StartInfo.FileName = "netstat";
@@ -90,17 +86,11 @@ namespace Toro
 
                 netstat.Start();
 
-
-
                 string output = netstat.StandardOutput.ReadToEnd();
 
                 netstat.WaitForExit();
 
-
-
                 var righe = output.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
-
-
 
                 foreach (var linea in righe)
                 {
@@ -119,16 +109,10 @@ namespace Toro
 
                             string pid = parts[4];
 
-
-
-
-
                             //Non tiene conto delle connessioni locali
 
                             if (!ipRemoto.StartsWith("127.") && !ipRemoto.StartsWith("::1") && ipRemoto != "0.0.0.0:0")
                             {
-
-                                 
 
                                     DataRow riga = dttDati.NewRow();
 
@@ -143,12 +127,6 @@ namespace Toro
                                     riga["Stato"] = stato;
 
                                     dttDati.Rows.Add(riga);
-
-
-
-
-
-                                 
 
                                 DgvComunicazioneInternet.DataSource = dttDati;
 
