@@ -1,3 +1,6 @@
+using Microsoft.VisualBasic.ApplicationServices;
+using static System.Resources.ResXFileRef;
+
 namespace Toro
 {
     public partial class Form1 : Form
@@ -15,8 +18,11 @@ namespace Toro
         private void convertitoriToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Cursor.Current = Cursors.WaitCursor;
-            FrmConvertitori convertitori = new FrmConvertitori();
-            convertitori.ShowDialog();
+            using (FrmConvertitori convertitori = new FrmConvertitori())
+            {
+                convertitori.ShowDialog();
+            }
+ 
             Cursor.Current = Cursors.Default;
         }
 

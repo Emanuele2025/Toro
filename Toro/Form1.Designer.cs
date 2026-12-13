@@ -42,9 +42,9 @@
             immaginiToolStripMenuItem = new ToolStripMenuItem();
             galleriaToolStripMenuItem = new ToolStripMenuItem();
             MniMicrosoft = new ToolStripMenuItem();
+            MniVarie = new ToolStripMenuItem();
             infoToolStripMenuItem = new ToolStripMenuItem();
             mniInformazioni = new ToolStripMenuItem();
-            MniVarie = new ToolStripMenuItem();
             mnsMenu.SuspendLayout();
             SuspendLayout();
             // 
@@ -113,10 +113,11 @@
             // convertitoriToolStripMenuItem
             // 
             convertitoriToolStripMenuItem.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            convertitoriToolStripMenuItem.Image = Properties.Resources.Converti;
             convertitoriToolStripMenuItem.Name = "convertitoriToolStripMenuItem";
             convertitoriToolStripMenuItem.Size = new Size(180, 22);
             convertitoriToolStripMenuItem.Text = "Convertitori...";
-            convertitoriToolStripMenuItem.ToolTipText = "Permettono di convertire numeri in testo, numeri in valori rumani ed altro";
+            convertitoriToolStripMenuItem.ToolTipText = "Apre la finestra per convertire numeri in testo, numeri in valori rumani ed altro";
             convertitoriToolStripMenuItem.Click += convertitoriToolStripMenuItem_Click;
             // 
             // mniVerifiche
@@ -161,6 +162,13 @@
             MniMicrosoft.ToolTipText = "Strumenti per il download delle immagini da Bing, quelli del blocco schermo o di contenuti suggeriti";
             MniMicrosoft.Click += MniMicrosoft_Click;
             // 
+            // MniVarie
+            // 
+            MniVarie.Name = "MniVarie";
+            MniVarie.Size = new Size(180, 22);
+            MniVarie.Text = "Varie";
+            MniVarie.Click += MniVarie_Click;
+            // 
             // infoToolStripMenuItem
             // 
             infoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { mniInformazioni });
@@ -176,13 +184,6 @@
             mniInformazioni.Text = "Informazioni...";
             mniInformazioni.ToolTipText = "Finestra informativa del programma";
             mniInformazioni.Click += mniInformazioni_Click;
-            // 
-            // MniVarie
-            // 
-            MniVarie.Name = "MniVarie";
-            MniVarie.Size = new Size(180, 22);
-            MniVarie.Text = "Varie";
-            MniVarie.Click += MniVarie_Click;
             // 
             // Form1
             // 
