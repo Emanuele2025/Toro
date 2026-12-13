@@ -141,6 +141,7 @@
             // immaginiToolStripMenuItem
             // 
             immaginiToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { galleriaToolStripMenuItem, MniMicrosoft });
+            immaginiToolStripMenuItem.Image = Properties.Resources.Immagini;
             immaginiToolStripMenuItem.Name = "immaginiToolStripMenuItem";
             immaginiToolStripMenuItem.Size = new Size(180, 22);
             immaginiToolStripMenuItem.Text = "Immagini";
@@ -149,7 +150,7 @@
             // galleriaToolStripMenuItem
             // 
             galleriaToolStripMenuItem.Name = "galleriaToolStripMenuItem";
-            galleriaToolStripMenuItem.Size = new Size(131, 22);
+            galleriaToolStripMenuItem.Size = new Size(180, 22);
             galleriaToolStripMenuItem.Text = "Galleria...";
             galleriaToolStripMenuItem.ToolTipText = "Permette di utilizzare una finestra come cornice digitale, selezionando una cartella con delle foto";
             galleriaToolStripMenuItem.Click += galleriaToolStripMenuItem_Click;
@@ -157,7 +158,7 @@
             // MniMicrosoft
             // 
             MniMicrosoft.Name = "MniMicrosoft";
-            MniMicrosoft.Size = new Size(131, 22);
+            MniMicrosoft.Size = new Size(180, 22);
             MniMicrosoft.Text = "Microsoft..";
             MniMicrosoft.ToolTipText = "Strumenti per il download delle immagini da Bing, quelli del blocco schermo o di contenuti suggeriti";
             MniMicrosoft.Click += MniMicrosoft_Click;

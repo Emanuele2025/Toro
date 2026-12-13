@@ -45,6 +45,7 @@
             lnkduckduckgo = new LinkLabel();
             lkluxwing = new LinkLabel();
             TxtEmail = new TextBox();
+            Lklfreeicon = new LinkLabel();
             ((System.ComponentModel.ISupportInitialize)pctLogo).BeginInit();
             SuspendLayout();
             // 
@@ -66,7 +67,7 @@
             BtnChiudi.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             BtnChiudi.Image = (Image)resources.GetObject("BtnChiudi.Image");
             BtnChiudi.ImageAlign = ContentAlignment.MiddleLeft;
-            BtnChiudi.Location = new Point(689, 415);
+            BtnChiudi.Location = new Point(689, 434);
             BtnChiudi.Name = "BtnChiudi";
             BtnChiudi.Size = new Size(75, 23);
             BtnChiudi.TabIndex = 6;
@@ -164,7 +165,7 @@
             // LnkIcon
             // 
             LnkIcon.AutoSize = true;
-            LnkIcon.Location = new Point(290, 369);
+            LnkIcon.Location = new Point(290, 366);
             LnkIcon.Name = "LnkIcon";
             LnkIcon.Size = new Size(474, 15);
             LnkIcon.TabIndex = 24;
@@ -195,7 +196,7 @@
             // lkluxwing
             // 
             lkluxwing.AutoSize = true;
-            lkluxwing.Location = new Point(290, 397);
+            lkluxwing.Location = new Point(290, 389);
             lkluxwing.Name = "lkluxwing";
             lkluxwing.Size = new Size(483, 15);
             lkluxwing.TabIndex = 27;
@@ -212,11 +213,23 @@
             TxtEmail.TabIndex = 28;
             TxtEmail.Text = "emanuelemattei@tutanota.com";
             // 
+            // Lklfreeicon
+            // 
+            Lklfreeicon.AutoSize = true;
+            Lklfreeicon.Location = new Point(290, 412);
+            Lklfreeicon.Name = "Lklfreeicon";
+            Lklfreeicon.Size = new Size(500, 15);
+            Lklfreeicon.TabIndex = 29;
+            Lklfreeicon.TabStop = true;
+            Lklfreeicon.Text = "Alcune icone utilizzate in questo programma sono fornite da  freeicon https://freeicon.com/it";
+            Lklfreeicon.LinkClicked += Lklfreeicon_LinkClicked;
+            // 
             // FrmInfoToro
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(800, 462);
+            Controls.Add(Lklfreeicon);
             Controls.Add(TxtEmail);
             Controls.Add(lkluxwing);
             Controls.Add(lnkduckduckgo);
@@ -263,5 +276,6 @@
         private LinkLabel lnkduckduckgo;
         private LinkLabel lkluxwing;
         private TextBox TxtEmail;
+        private LinkLabel Lklfreeicon;
     }
 }
