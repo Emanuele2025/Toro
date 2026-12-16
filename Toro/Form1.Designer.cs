@@ -82,7 +82,7 @@
             mniChiudi.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             mniChiudi.Image = Properties.Resources.chiudi_16;
             mniChiudi.Name = "mniChiudi";
-            mniChiudi.Size = new Size(111, 22);
+            mniChiudi.Size = new Size(180, 22);
             mniChiudi.Text = "Chiudi";
             mniChiudi.Click += mniChiudi_Click;
             // 
@@ -98,7 +98,7 @@
             informazioniPCToolStripMenuItem.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             informazioniPCToolStripMenuItem.Image = Properties.Resources.computer;
             informazioniPCToolStripMenuItem.Name = "informazioniPCToolStripMenuItem";
-            informazioniPCToolStripMenuItem.Size = new Size(175, 22);
+            informazioniPCToolStripMenuItem.Size = new Size(180, 22);
             informazioniPCToolStripMenuItem.Text = "Informazioni PC...";
             informazioniPCToolStripMenuItem.ToolTipText = "Apre una finestra per fornire informazioni sul hardware del proprio pc";
             informazioniPCToolStripMenuItem.Click += informazioniPCToolStripMenuItem_Click;
@@ -157,6 +157,7 @@
             // 
             // MniMicrosoft
             // 
+            MniMicrosoft.Image = Properties.Resources.Windows;
             MniMicrosoft.Name = "MniMicrosoft";
             MniMicrosoft.Size = new Size(180, 22);
             MniMicrosoft.Text = "Microsoft..";
