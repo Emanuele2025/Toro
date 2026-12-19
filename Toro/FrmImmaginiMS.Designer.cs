@@ -114,11 +114,14 @@
             // 
             // BtnScaricaSfondoBing
             // 
+            BtnScaricaSfondoBing.Image = Properties.Resources.Download;
+            BtnScaricaSfondoBing.ImageAlign = ContentAlignment.MiddleLeft;
             BtnScaricaSfondoBing.Location = new Point(8, 70);
             BtnScaricaSfondoBing.Name = "BtnScaricaSfondoBing";
             BtnScaricaSfondoBing.Size = new Size(75, 23);
             BtnScaricaSfondoBing.TabIndex = 7;
             BtnScaricaSfondoBing.Text = "Scarica";
+            BtnScaricaSfondoBing.TextAlign = ContentAlignment.MiddleRight;
             BtnScaricaSfondoBing.UseVisualStyleBackColor = true;
             BtnScaricaSfondoBing.Click += BtnScaricaSfondoBing_Click;
             // 

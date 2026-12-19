@@ -38,7 +38,7 @@ namespace Toro
 
         private async void FrmImmaginiMS_Load(object sender, EventArgs e)
         {
-            
+            //TODO: FAre caricamento per la prima e seconda targhetta
             try
             {
 
@@ -776,7 +776,7 @@ namespace Toro
                     .ToList();
 
                 List<string> fileNames = files.Select(f => f.NomeFile).ToList();
-                // lsbListaFile.DataSource = fileNames;
+                
 
                 // Se ci sono file, seleziona il primo e carica l'immagine
                 if (fileNames.Count > 0)
